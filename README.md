@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="mailto:bernardofariasilva14@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
-  <a href="[PREENCHER: link do portfólio]"><img src="https://img.shields.io/badge/Portf%C3%B3lio-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"></a>
+  <a href="https://www.bernardofsilva.com/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"></a>
 </p>
 
 ---
@@ -22,11 +22,11 @@ Como **freelancer**, desenvolvo sites, agentes conversacionais e soluções de I
 
 | Projeto | O que é | Stack | Status |
 |---|---|---|---|
-| **Gran Wine** | Agente de IA para atendimento via WhatsApp | IA generativa · WhatsApp · [PREENCHER: stack] | Funcional, testado e validado · 2025.2 |
-| **Ensina** 🔒 | Plataforma de aprendizado ativo (técnica Feynman) com assistente de IA por texto e voz | Next.js · TypeScript · OpenAI · Claude API · Supabase | [PREENCHER: status] · 2026.1 |
-| **DG Dani Gontijo** 🔒 | E-commerce com pagamento, frete e proteção integrados | Next.js · TypeScript · Supabase · Mercado Pago · Melhor Envio · Cloudflare · Vercel | [PREENCHER: status] · 2026.2 |
-| **Sites para clientes** | 3 sites entregues como freelancer, do levantamento de requisitos à publicação | Claude Code · [PREENCHER: stack] | 3 sites publicados · 2026 |
-| **Assistente de IA — área médica** | Assistente personalizado com automações integradas ao Google Workspace | IA generativa · Google Workspace · [PREENCHER: stack] | Projeto freelancer · 2025.2 |
+| **Gran Wine** | Agente de IA para atendimento via WhatsApp | IA generativa · WhatsApp · TypeScript · Supabase | Funcional, testado e validado · 2025.2 |
+| **Ensina** 🔒 | Plataforma de aprendizado ativo (técnica Feynman) com assistente de IA por texto e voz | Next.js · TypeScript · OpenAI · Claude API · Supabase | Desativado · 2026.1 |
+| **DG Dani Gontijo** 🔒 | E-commerce com pagamento, frete e proteção integrados | Next.js · TypeScript · Supabase · Mercado Pago · Melhor Envio · Cloudflare · Vercel | 2026.2 |
+| **Sites para clientes** | 3 sites entregues como freelancer, do levantamento de requisitos à publicação | TypeScript · Claude Code · Supabase | 3 sites publicados · 2026 |
+| **Assistente de IA — área médica** | Assistente personalizado com automações integradas ao Google Workspace | IA generativa · Google Workspace · TypeScript · Supabase | Projeto freelancer · 2025.2 |
 
 <sub>🔒 código privado</sub>
 
@@ -62,4 +62,4 @@ Como **freelancer**, desenvolvo sites, agentes conversacionais e soluções de I
 ## 📫 Contato
 
 - **E-mail:** [bernardofariasilva14@gmail.com](mailto:bernardofariasilva14@gmail.com)
-- **Portfólio:** [PREENCHER: link do portfólio]
+- **Portfólio:** [bernardofsilva.com](https://www.bernardofsilva.com/)
